@@ -1,0 +1,68 @@
+{
+  "assignment": "project69",
+  "repo": "swagger-ui",
+  "repo_url": "https://github.com/swagger-api/swagger-ui",
+  "code_dir": "/Users/qiaotengteng/Desktop/work/project69/swagger-ui",
+  "baseline_commit": "b436350cb901",
+  "language": "JavaScript",
+  "package_manager": "npm",
+  "framework_or_stack": "React、Express、Webpack、Jest、ESLint",
+  "status": "ready_to_start",
+  "ready_to_start": true,
+  "containers_started": false,
+  "app_dir": "/app",
+  "passwordless_ssh": true,
+  "ssh_config": ".assignment_state/ssh/config",
+  "ssh_key": ".assignment_state/ssh/id_ed25519",
+  "image": "project69-swagger_ui-env:latest",
+  "container_prefix": "project69-swagger_ui-env",
+  "required_tools": [
+    "curl",
+    "wget",
+    "git",
+    "unzip",
+    "rsync",
+    "bash",
+    "openssh-server"
+  ],
+  "scripts": {
+    "start": "start_assignment_envs.sh",
+    "reset": "reset_assignment_envs.sh",
+    "capture_patch": "capture_patch.sh",
+    "close_prompt_round": "close_prompt_round.sh"
+  },
+  "ports": {
+    "selected_group": null,
+    "ssh": [],
+    "web": []
+  },
+  "models": [
+    {
+      "env": "env-1",
+      "model": "GPT5.4"
+    },
+    {
+      "env": "env-2",
+      "model": "Gemini 3.1 pro"
+    },
+    {
+      "env": "env-3",
+      "model": "DeepSeek-v4"
+    },
+    {
+      "env": "env-4",
+      "model": "Doubao-Seed-2.0-Code"
+    },
+    {
+      "env": "env-5",
+      "model": "GLM-5.1"
+    }
+  ],
+  "baseline_commands": [
+    "npm ci",
+    "npm run lint",
+    "npm test",
+    "npm run test:unit",
+    "npm run build"
+  ]
+}
